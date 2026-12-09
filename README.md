@@ -1,6 +1,6 @@
 # Intro to Power BI
 
-Practice data for Weledi Academy’s Intro to Power BI training.
+Practice data for Intro to Power BI training.
 
 **Synthetic data only.** All sales, products, prices and discounts are fictional. This is not a GSM Home sales report.
 
