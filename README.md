@@ -15,5 +15,5 @@ Practice data for Intro to Power BI training.
 
 A larger practice case for after the workshop: report the reach of a fictional school leadership programme in Tanzania Mainland and Zanzibar. The brief, the business problem, the tasks and the numbers to check are in [school-leadership-reach](school-leadership-reach/README.md).
 
-- Data: Participation.csv (19,056 rows, one person in one activity) and Activities.csv (58 activities) in the [Data](school-leadership-reach/Data) folder, plus Database.xlsx with both tables.
-- Maps: region boundaries for the Shape map visual in the [Maps](school-leadership-reach/Maps) folder.
+- Data: Participation.csv (19,056 rows, one person in one activity) and Activities.csv (58 activities) in the [school-leadership-reach](school-leadership-reach) folder, plus Database.xlsx with both tables.
+- Maps: region boundaries for the Shape map visual (the two .topojson files in the same folder).
