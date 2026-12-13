@@ -2,6 +2,8 @@
 
 Training data only. The School Leadership Capacity Building (SLCB) Programme, its participants, activities and results are fictional. NECTA and TIE (Tanzania Institute of Education) are real Tanzanian institutions named only to make the case feel familiar; they are not involved in this programme and nothing here describes their work. "West African School Leadership", "Elimu Policy Research", "Women in Education Mtandao" and "Education Fund" are invented names. Names, phone numbers, email addresses and bank details in the files are made up.
 
+Live dashboard: [open the SLCB Reach Dashboard in Power BI](https://app.powerbi.com/view?r=eyJrIjoiMzMzMzkyOTMtYjY3OS00ZmI1LWI0NzQtOGI2ZDk1NmQyN2YzIiwidCI6ImQyMWUwOGFhLWQ5MTItNDljZi1iZGI4LTMyNmEwYWQzNjFmMSJ9). It opens in your browser; no sign-in is needed.
+
 This case follows the Intro to Power BI workshop. In the workshop you built a one-page report from the Weledi data. Here you practise the same skills on a larger, messier problem: reporting the reach of a national programme.
 
 ## 1. The business problem
@@ -145,4 +147,4 @@ Unique participants by implementer: West African School Leadership 3,471; NECTA 
 
 ## 8. Reference dashboard
 
-A finished example, SLCB Reach Dashboard.pbix, will be added to this folder. Try the tasks yourself first, then open it to compare your choices. To refresh it on your computer, open Transform data > Data source settings, choose Change Source, and point it to Database.xlsx after you download it.
+You can explore the finished example online: [SLCB Reach Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzMzMzkyOTMtYjY3OS00ZmI1LWI0NzQtOGI2ZDk1NmQyN2YzIiwidCI6ImQyMWUwOGFhLWQ5MTItNDljZi1iZGI4LTMyNmEwYWQzNjFmMSJ9). Try the tasks yourself first, then open it to compare your choices. The .pbix file, SLCB Reach Dashboard.pbix, will be added to this folder. To refresh it on your computer, open Transform data > Data source settings, choose Change Source, and point it to Database.xlsx after you download it.
