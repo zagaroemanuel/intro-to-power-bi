@@ -1,6 +1,6 @@
 # School Leadership Reach - Power BI practice case
 
-Training data only. The School Leadership Capacity Building (SLCB) Programme, its participants, activities and results are fictional. NECTA and TIE (Tanzania Institute of Education) are real Tanzanian institutions named only to make the case feel familiar; they are not involved in this programme and nothing here describes their work. "West African School Leadership", "Elimu Policy Research", "Women in Education Mtandao" and "Dummy Education Fund" are invented names. Names, phone numbers, email addresses and bank details in the files are made up.
+Training data only. The School Leadership Capacity Building (SLCB) Programme, its participants, activities and results are fictional. NECTA and TIE (Tanzania Institute of Education) are real Tanzanian institutions named only to make the case feel familiar; they are not involved in this programme and nothing here describes their work. "West African School Leadership", "Elimu Policy Research", "Women in Education Mtandao" and "Education Fund" are invented names. Names, phone numbers, email addresses and bank details in the files are made up.
 
 This case follows the Intro to Power BI workshop. In the workshop you built a one-page report from the Weledi data. Here you practise the same skills on a larger, messier problem: reporting the reach of a national programme.
 
