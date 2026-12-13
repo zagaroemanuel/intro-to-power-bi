@@ -42,7 +42,7 @@ They also asked for:
 
 ## 3. The data
 
-Two tables. Load them from the Data folder or straight from GitHub (see section 6).
+Two tables. Download them from this folder or load them straight from GitHub (see section 6).
 
 ### Participation.csv (also Sheet1 of Database.xlsx)
 
@@ -67,7 +67,7 @@ ActivityID joins the two tables. Its format is focus area, year, half and number
 
 ### Map files
 
-The Maps folder holds region boundaries for Mainland and Zanzibar (TopoJSON, from the 2022 census geography) for use with the Shape map visual. A bubble map using Region or Council names also works.
+The two .topojson files in this folder hold region boundaries for Mainland and Zanzibar (TopoJSON, from the 2022 census geography) for use with the Shape map visual. A bubble map using Region or Council names also works.
 
 ## 4. Rules that make the numbers right
 
@@ -120,12 +120,12 @@ DIVIDE (
 
 ## 6. How to load the data
 
-Option A, from your computer: download the files from the Data folder, then use Home > Get data > Text/CSV, and choose Data/Participation.csv, then repeat for Data/Activities.csv. Or use Get data > Excel workbook with Data/Database.xlsx and tick Sheet1 and Sheet2 (rename them Participation and Activities).
+Option A, from your computer: download the files from this folder, then use Home > Get data > Text/CSV, and choose Participation.csv, then repeat for Activities.csv. Or use Get data > Excel workbook with Database.xlsx and tick Sheet1 and Sheet2 (rename them Participation and Activities).
 
 Option B, straight from GitHub: Home > Get data > Web, paste the Raw link, and choose Anonymous if Power BI asks how to sign in.
 
-- Participation: https://raw.githubusercontent.com/zagaroemanuel/intro-to-power-bi/refs/heads/main/school-leadership-reach/Data/Participation.csv
-- Activities: https://raw.githubusercontent.com/zagaroemanuel/intro-to-power-bi/refs/heads/main/school-leadership-reach/Data/Activities.csv
+- Participation: https://raw.githubusercontent.com/zagaroemanuel/intro-to-power-bi/refs/heads/main/school-leadership-reach/Participation.csv
+- Activities: https://raw.githubusercontent.com/zagaroemanuel/intro-to-power-bi/refs/heads/main/school-leadership-reach/Activities.csv
 
 ## 7. Check your numbers
 
@@ -145,4 +145,4 @@ Unique participants by implementer: West African School Leadership 3,471; NECTA 
 
 ## 8. Reference dashboard
 
-A finished example, SLCB Reach Dashboard.pbix, will be added to a PowerBI folder here. Try the tasks yourself first, then open it to compare your choices. To refresh it on your computer, open Transform data > Data source settings, choose Change Source, and point it to Data/Database.xlsx after you download it.
+A finished example, SLCB Reach Dashboard.pbix, will be added to this folder. Try the tasks yourself first, then open it to compare your choices. To refresh it on your computer, open Transform data > Data source settings, choose Change Source, and point it to Database.xlsx after you download it.
