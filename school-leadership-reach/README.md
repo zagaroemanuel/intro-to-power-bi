@@ -1,6 +1,6 @@
 # School Leadership Reach - Power BI practice case
 
-Training data only. The School Leadership Capacity Building (SLCB) Programme, its participants, activities and results are fictional. NECTA and TIE (Tanzania Institute of Education) are real Tanzanian institutions named only to make the case feel familiar; they are not involved in this programme and nothing here describes their work. "West African School Leadership NGO", "Elimu Policy Research", "Women in Education Mtandao" and "Dummy Education Fund" are invented names. Names, phone numbers, email addresses and bank details in the files are made up.
+Training data only. The School Leadership Capacity Building (SLCB) Programme, its participants, activities and results are fictional. NECTA and TIE (Tanzania Institute of Education) are real Tanzanian institutions named only to make the case feel familiar; they are not involved in this programme and nothing here describes their work. "West African School Leadership", "Elimu Policy Research", "Women in Education Mtandao" and "Dummy Education Fund" are invented names. Names, phone numbers, email addresses and bank details in the files are made up.
 
 This case follows the Intro to Power BI workshop. In the workshop you built a one-page report from the Weledi data. Here you practise the same skills on a larger, messier problem: reporting the reach of a national programme.
 
@@ -13,7 +13,7 @@ Four implementers deliver the work, each through a focus area (FA):
 | Focus area | Implementer | What they deliver |
 |---|---|---|
 | FA1 | NECTA | Policy dialogue: national, regional and council policy forums |
-| FA2 | West African School Leadership NGO | Professional development: face-to-face training, coaching calls, communities of learning, monitoring visits |
+| FA2 | West African School Leadership | Professional development: face-to-face training, coaching calls, communities of learning, monitoring visits |
 | FA2 | Women in Education Mtandao | Gender work inside FA2: women in school leadership workshops and mentoring |
 | FA3 | Elimu Policy Research | Research: grant orientation, fieldwork, data validation and dissemination events |
 | FA4 | NECTA | Advocacy: school leadership advocacy meetings and webinars |
@@ -141,7 +141,7 @@ With no filters:
 | Unique participants working in Zanzibar | 148 |
 | Date range of activities | 28 July 2025 to 14 November 2026 |
 
-Unique participants by implementer: West African School Leadership NGO 3,471; NECTA 1,325; Elimu Policy Research 978; Women in Education Mtandao 636. These add up to 6,410, which is more than 3,646. If your total card shows 6,410, you are adding distinct counts (rule 2).
+Unique participants by implementer: West African School Leadership 3,471; NECTA 1,325; Elimu Policy Research 978; Women in Education Mtandao 636. These add up to 6,410, which is more than 3,646. If your total card shows 6,410, you are adding distinct counts (rule 2).
 
 ## 8. Reference dashboard
 
