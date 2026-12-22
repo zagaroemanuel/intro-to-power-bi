@@ -6,7 +6,7 @@ Litter on the shores of Africa's Great Lakes ends up in the water, in fishing ne
 
 The project team has limited resources for its next litter prevention campaign. It needs to know where to act, which kinds of litter to target and which companies to approach about their packaging.
 
-This is real data from two published papers, not synthetic data. The values are unchanged. The files keep the layout of the original supplementary tables, including title rows, merged headers, totals rows, extra spaces and mixed coordinate formats, so part of the work is cleaning them in Power Query.
+The two files are the supplementary tables (Table S1) of the papers below, in their original layout: title rows, merged headers, totals rows, extra spaces and coordinates in mixed formats. Clean them in Power Query before you build the report.
 
 ## The papers
 
