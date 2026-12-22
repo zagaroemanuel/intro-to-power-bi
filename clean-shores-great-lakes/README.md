@@ -22,7 +22,7 @@ The two files are the supplementary tables (Table S1) of the papers below, in th
 
 The brand audit is pooled across the whole study and has no site column, so brand analysis stays at study level.
 
-This copy of the waste audit holds the site details and the plastic item columns (cigarettes, plastic food items, bags, hard plastics and soft plastics). The other categories, such as clothing, fishing gear, glass, metal and paper, will be added later at the same link.
+The waste audit holds all 87 item columns, in 12 materials from plastics to electrical waste. A few small changes make it easier to work with: five repeated column names now include their material (Paper bags, Other sanitary, Other medical, Other paper and Other pottery/ceramics), the item category row names the material for every group after plastics, and the last two columns were left out because one is empty and the other repeats Total items.
 
 ## The business problem
 
